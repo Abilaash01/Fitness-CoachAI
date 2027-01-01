@@ -11,6 +11,7 @@ No gym, no account, no fees.
 - **Guided workouts:** timed warm-up, circuit and cool-down with animated demos from a female or male coach
 - **Timed walks:** easy and brisk intervals with a turnaround cue
 - **Daily plan:** weigh-in, meals, walk, workout and bedtime in order
+- **Calendar reminders:** add daily alerts to iPhone Calendar or Google Calendar
 - **Calorie and protein tracking:** type in your meals and see what is left for the day
 - **Flexible schedule:** skip or shorten a day and the goal date adjusts
 - **Progress:** weight trend, streak, calendar and daily reports
@@ -53,7 +54,7 @@ Your data is saved in your browser on your device. The app has no server and doe
 
 ## Limitations
 
-- Reminders pop up only while the app is open. For alerts when it is closed, use your phone's reminders or calendar.
+- In-app reminders pop up only while the app is open. For alerts when it is closed, add the calendar reminders.
 - Food is entered by hand. Photo recognition is not included in this version.
 - Progress does not sync between devices.
 
@@ -71,15 +72,22 @@ Then open http://localhost:8000.
 
 ## Project structure
 
-| File | Purpose |
-|---|---|
-| `index.html` | Layout and styles |
-| `app.js` | Planning math, screens, timers and storage |
-| `moves.js` | Exercise steps, muscles and effort values |
-| `figures.js` | Exercise poses, names and tips |
-| `draw.js` | Animated coaches |
-| `sw.js` | Offline support |
-| `manifest.webmanifest`, `icon-*.png` | Home screen install |
+```text
+.
+├── index.html             Page layout
+├── css/
+│   └── styles.css         Styles
+├── js/
+│   ├── app.js             Planning math, screens, timers and storage
+│   ├── moves.js           Exercise steps, muscles and effort values
+│   ├── figures.js         Exercise poses, names and tips
+│   └── draw.js            Animated coaches
+├── icons/                 Home screen icons
+├── manifest.webmanifest   Install settings
+└── sw.js                  Offline support
+```
+
+`index.html`, `sw.js` and the manifest stay at the root so the app installs and works offline.
 
 ## Disclaimer
 
